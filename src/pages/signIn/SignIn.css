@@ -1,0 +1,154 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap");
+
+.signin {
+  display: flex;
+  flex-direction: column;
+  height: 1000px;
+  justify-content: space-between;
+  padding: 24px;
+  align-items: center;
+  width: 100%;
+}
+
+.signin--logo {
+  width: 127px;
+  height: auto;
+}
+
+.signin__cont {
+  padding: 40px;
+  border: 1px solid var(--Transparent-Secondry-Transparent, #e6eaed);
+  border-radius: 10px;
+  align-items: start;
+  gap: 20px;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+}
+
+.signin__cont h3 {
+  font-family: "Nunito Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100,
+    "YTLC" 500;
+  font-size: 24px;
+  color: #212b36;
+}
+
+.signin__cont p {
+  color: #646b72;
+  font-family: "Nunito Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100,
+    "YTLC" 500;
+  font-size: 16px;
+}
+
+.signin__cont form {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  width: 100%;
+}
+
+.signin__cont form label {
+  font-family: "Nunito Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100,
+    "YTLC" 500;
+  font-size: 16px;
+}
+.signin__cont form label span {
+  font-family: "Nunito Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100,
+    "YTLC" 500;
+  font-size: 14px;
+  line-height: 21px;
+  letter-spacing: 0%;
+  color: red;
+}
+
+.signin__cont form input {
+  padding: 12px 12px;
+  border: 1px solid var(--Transparent-Secondry-Transparent, #e6eaed);
+  background: var(--Brand-White, #ffffff);
+  outline: none;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+.signin__cont form button {
+  background-color: #fe9f43;
+  border: none;
+  border-radius: 5px;
+  padding: 12px 16px;
+  color: #ffffff;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 16px;
+}
+
+.signin__cont form button span {
+  border: none;
+  border-radius: 5px;
+  color: #ffffff;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 16px;
+}
+
+.forgotpass {
+  color: #e04f16;
+  font-weight: 500;
+  font-size: 16px;
+  align-self: flex-end;
+}
+
+.signin__reg {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.signin__reg--link span {
+  color: #1b2850;
+  font-weight: 500;
+  font-size: 15px;
+}
+
+.signin--or {
+  width: 100%;
+  text-align: center;
+}
+
+.singin__type {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.singin__type__cart {
+  padding: 15px 50px;
+  border-radius: 10px;
+  align-items: center;
+  border: none;
+  cursor: pointer;
+}
+
+.singin__type__cart img {
+  width: 30px;
+}

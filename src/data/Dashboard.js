@@ -10,6 +10,10 @@ import salespurchaseTopImg from "..//assets/dashboard-sales_purchase-left-top-im
 import sales_purchase_right_mid_img1 from "../assets/dashboard-sales_purchase-right-mid-cart-img1.png"
 import sales_purchase_right_mid_img2 from "../assets/dashboard-sales_purchase-right-mid-cart-img2.png"
 import sales_purchase_right_mid_img3 from "../assets/dashboard-sales_purchase-right-mid-cart-img3.png"
+import productsCartTopImg1 from "../assets/dashboard-products-cart-top-img1.png"
+import productsCartTopImg2 from "../assets/dashboard-products-cart-top-img2.png"
+import productsCartTopImg3 from "../assets/dashboard-products-cart-top-img3.png"
+import productsCartcartImg1 from "../assets/dashboard-products-cart-cart-img1.png"
 
 export const top = {
     title: 'Welcome, ',
@@ -120,6 +124,141 @@ export const sales_purchase_right_user = [
 
 export const products = [
     {
-        
+        topImg: productsCartTopImg1,
+        title: 'Top Selling Products',
+        carts: [
+            {
+                img: productsCartcartImg1,
+                title: 'Charger Cable - Lighting',
+                prog: '25%',
+                progCol: '#3EB780',
+                price: '$187',
+                sales: '247+ Sales',
+            },
+            {
+                img: productsCartcartImg1,
+                title: 'Yves Saint Eau De Parfum',
+                prog: '25%',
+                progCol: '#3EB780',
+                price: '$145',
+                sales: '289+ Sales'
+            },
+            {
+                img: productsCartcartImg1,
+                title: 'Apple Airpods 2',
+                prog: '25%',
+                progCol: '#3EB780',
+                price: '$458',
+                sales: '300+ Sales'
+            },
+            {
+                img: productsCartcartImg1,
+                title: 'Vacuum Cleaner',
+                prog: '25%',
+                progCol: '#E70D0D',
+                price: '$139',
+                sales: '225+ Sales'
+            },
+            {
+                img: productsCartcartImg1,
+                title: 'Samsung Galaxy S21 Fe 5g',
+                prog: '25%',
+                progCol: '#3EB780',
+                price: '$898',
+                sales: '365+ Sales'
+            },
+        ]
+    },
+    {
+        topImg: productsCartTopImg2,
+        title: 'Low Stock Products',
+        carts: [
+            {
+                img: productsCartcartImg1,
+                title: 'Vacuum Cleaner Robot',
+                prog: '25%',
+                progCol: '#3EB780',
+                price: 'ID : #940004',
+                sales: '247+ Sales',
+            },
+            {
+                img: productsCartcartImg1,
+                title: 'Dell XPS 13',
+                prog: '25%',
+                progCol: '#3EB780',
+                price: 'ID : #665814',
+                sales: '289+ Sales'
+            },
+            {
+                img: productsCartcartImg1,
+                title: 'KitchenAid Stand Mixer',
+                prog: '25%',
+                progCol: '#3EB780',
+                price: 'ID : #325569',
+                sales: '300+ Sales'
+            },
+            {
+                img: productsCartcartImg1,
+                title: "Levi's Trucker Jacket",
+                prog: '25%',
+                progCol: '#E70D0D',
+                price: 'ID : #124588',
+                sales: '225+ Sales'
+            },
+            {
+                img: productsCartcartImg1,
+                title: "Lay's Classic",
+                prog: '25%',
+                progCol: '#3EB780',
+                price: 'ID : #365586',
+                sales: '365+ Sales'
+            },
+        ]
+    },
+    {
+        topImg: productsCartTopImg3,
+        title: 'Recent Sales',
+        carts: [
+            {
+                img: productsCartcartImg1,
+                title: 'Apple Watch Series 9',
+                prog: 'Processing',
+                progCol: '#6938EF',
+                price: 'Electronics',
+                sales: '$640',
+            },
+            {
+                img: productsCartcartImg1,
+                title: 'Gold Bracelet',
+                prog: 'Cancelled',
+                progCol: '#E70D0D',
+                price: 'Fashion',
+                sales: '$126'
+            },
+            {
+                img: productsCartcartImg1,
+                title: 'Parachute Down Duvet',
+                prog: 'Onhold',
+                progCol: '#3EB780',
+                price: 'Health',
+                sales: '$89'
+            },
+            {
+                img: productsCartcartImg1,
+                title: 'YETI Rambler Tumbler',
+                prog: 'Processing',
+                progCol: '#6938EF',
+                price: 'Sports',
+                sales: '$65'
+            },
+            {
+                img: productsCartcartImg1,
+                title: 'Osmo Genius Starter Kit',
+                prog: 'Completed',
+                progCol: '#3EB780',
+                price: 'Lifestyles',
+                sales: '$87.56'
+            },
+        ]
     }
 ]

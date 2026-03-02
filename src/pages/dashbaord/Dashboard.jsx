@@ -1,4 +1,4 @@
-import {top, total, summary,sales_purchase_top,sales_purchase_right_user} from "../../data/Dashboard"
+import {top, total, summary,sales_purchase_top,sales_purchase_right_user, products} from "../../data/Dashboard"
 import "./Dashboard.css"
 import sales_purchase_left_bot_img from "../../assets/dashboard-sales_purchase-left-bot-img.png"
 import salespurchaserightTopImg from "../../assets/dashboard-sales_purchase-right-top-img.png"
@@ -98,7 +98,37 @@ const Dashboard = () => {
           </div>
         </div>
         <div className="dashboard__products">
-          
+          {
+            products.map((cart,index) => (
+              <div className="dashboard__products__cart" key={index}>
+                <h3>
+                  <img src={cart.topImg} alt="" />
+                  {cart.title}
+                </h3>
+                <hr style={{width:'100%'}}/>
+                <div className="dashboard__products__cart__cont">
+                  {
+                    cart.carts.map((cart,index) => (
+                      <div className="products__cart__cart" key={index}>
+                        <div className="products__cart__cart__left">
+                          <img src={cart.img} alt="" />
+                          <div className="products__cart__cart__left__text">
+                            <p className="products__cart__cart--title">{cart.title}</p>
+                          <div>
+                            <p>{cart.price}</p>
+                            <p>-</p>
+                            <p>{cart.sales}</p>
+                          </div>
+                          </div>
+                        </div>
+                        <p style={{color:'white', background:`${cart.progCol}`}} className="products__cart__cart__prog">{cart.prog}</p>
+                      </div>
+                    ))
+                  }
+                </div>
+              </div>
+            ))
+          }
         </div>
       </div>
     </div>
